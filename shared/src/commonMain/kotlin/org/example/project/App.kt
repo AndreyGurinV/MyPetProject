@@ -44,6 +44,9 @@ fun App() {
                     Text("Compose: $greeting")
                 }
             }
+            AnimatedVisibility(!showContent) {
+                MyWindow()
+            }
         }
     }
 }
